@@ -86,3 +86,8 @@ Copy the four resulting artifacts into `dist/` and push.
 Furnace is © tildearrow and contributors, licensed **GPL-2.0-or-later**. This
 web port and its front-ends inherit that license. See the upstream
 [LICENSE](https://github.com/tildearrow/furnace/blob/master/LICENSE).
+
+## Offline single-file builds
+
+`app-offline.html` (full tracker, ~20 MB) and `player-offline.html` (web player, ~6 MB) embed the
+Furnace engine — one file each, no CDN, no server, no network. Open directly from `file://`.
