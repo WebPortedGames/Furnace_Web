@@ -36,7 +36,7 @@ open the HTML from anywhere (including `file://`) and it just works.
 The CDN base in both files is:
 
 ```
-https://cdn.jsdelivr.net/gh/Multi-Language-Coder/Furnace_Web@main/dist/
+https://cdn.jsdelivr.net/gh/WebPortedGames/Furnace_Web@main/dist/
 ```
 
 `@main` is cached by jsDelivr for ~12 h. For an **immutable, long-cached** URL,
